@@ -1,0 +1,4 @@
+<?php
+$MESS['SITE_USERS_VISIT_TITLE_IP'] = 'IP';
+$MESS['SITE_USERS_VISIT_TITLE_DATETIME'] = 'Дата и время посещения';
+$MESS['SITE_USERS_VISIT_TITLE_REFERER'] = 'Referer';
